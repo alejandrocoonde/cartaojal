@@ -1,10 +1,15 @@
-# Sustituye el bloque backend completo por el de DecapBridge Classic.
 backend:
   name: git-gateway
+  repo: alejandrocoonde/cartaojal
   branch: main
-  identity_url: https://pendiente.invalid/identity
-  gateway_url: https://pendiente.invalid/git
+  auth_type: pkce
+  base_url: https://auth.decapbridge.com
+  auth_endpoint: /sites/d47e644d-41fb-4881-af06-94e17229f2d0/pkce
+  auth_token_endpoint: /sites/d47e644d-41fb-4881-af06-94e17229f2d0/token
+  gateway_url: https://gateway.decapbridge.com
 
+site_url: https://alejandrocoonde.github.io/cartaojal/
+display_url: https://alejandrocoonde.github.io/cartaojal/
 locale: es
 media_folder: uploads
 public_folder: /uploads
