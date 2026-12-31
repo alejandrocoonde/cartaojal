@@ -23,6 +23,13 @@
       "texto": "Desde 2008, el blog del Telecentro guarda la memoria de los talleres, las tardes de informática y los días del libro en Cartaojal.\n\nEn el archivo podéis buscar por año y volver a los cursos de mecanografía o a las actividades de Semana Blanca. Encontraréis el enlace al final de esta sección.\n\nSi reconocéis un taller en el que participasteis, nos encantará escuchar vuestro recuerdo en la biblioteca.",
       "foto": "",
       "alt": ""
+    },
+    {
+      "fecha": "2026-12-31",
+      "titulo": "ejemplo1",
+      "categoria": "Actividades",
+      "texto": "adfaefe",
+      "foto": "/uploads/1archivos_descargados.jpeg"
     }
   ]
 }
