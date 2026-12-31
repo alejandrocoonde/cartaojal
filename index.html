@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca Municipal de Cartaojal · Antequera</title>
+<meta name="description" content="Consulta los horarios, descubre talleres y cuentacuentos y elige tu próxima lectura en la Biblioteca Municipal de Cartaojal, Antequera.">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="canonical" href="https://alejandrocoonde.github.io/cartaojal/">
+<meta property="og:url" content="https://alejandrocoonde.github.io/cartaojal/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Biblioteca Municipal de Cartaojal">
+<meta property="og:description" content="Lecturas, talleres y vida cultural en Cartaojal. Consulta el horario y prepara tu visita.">
+<meta property="og:image" content="https://alejandrocoonde.github.io/cartaojal/assets/compartir.jpg">
+<meta property="og:image:alt" content="Un pueblo andaluz entre las páginas de un libro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Biblioteca Municipal de Cartaojal">
+<meta name="twitter:description" content="Agenda, lecturas y horarios en Cartaojal, Antequera.">
+<meta name="twitter:image" content="https://alejandrocoonde.github.io/cartaojal/assets/compartir.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Library","name":"Biblioteca Municipal de Cartaojal","url":"https://alejandrocoonde.github.io/cartaojal/","telephone":"+34952708364","address":{"@type":"PostalAddress","streetAddress":"Edificio de Usos Múltiples","addressLocality":"Cartaojal, Antequera","addressRegion":"Málaga","addressCountry":"ES"}}
+</script>
+<link rel="icon" href="assets/libro.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,60,500;0,60,600;1,60,500&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="wrap bar">
+<a class="brand" href="#portada"><img src="assets/libro.svg" width="48" height="44" alt="">Biblioteca Municipal<br>de Cartaojal</a>
+<nav aria-label="Principal"><a href="#portada" aria-current="location">Portada</a><a href="#novedades">Novedades</a><a href="#estanteria">Estantería</a><a href="#visita">Visítanos</a></nav>
+<button id="moon" aria-label="Modo lectura nocturna" aria-pressed="false" title="Modo lectura nocturna"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15A9.5 9.5 0 0 1 9 3a9.5 9.5 0 1 0 12 12Z"/></svg></button>
+<div id="mark" aria-label="Página 1 de 4"><b>01</b><span>04</span></div>
+</div></header>
+<main id="contenido" class="wrap">
+<section id="portada">
+<div><small>Cartaojal · Antequera, Málaga</small>
+<h1>Biblioteca<br>Municipal<br><i>de Cartaojal</i></h1>
+<p>Un lugar para leer, aprender y encontrarnos<br class="wide"> en el corazón de nuestro pueblo.</p>
+<div class="actions"><a class="cta" href="#novedades">Abrir el libro <span>↓</span></a><a id="status" href="#visita">Ver horario</a></div></div>
+<img id="art" src="assets/cartaojal.webp" width="1305" height="1206" fetchpriority="high" alt="Ilustración de un pueblo blanco entre olivos que nace de un libro abierto">
+</section>
+<section id="novedades"><small>Capítulo I</small>
+<div class="row"><h2>Novedades</h2><label>⌕ <input aria-label="Buscar entradas" type="search" maxlength="100" placeholder="Buscar entradas"></label></div>
+<div id="filters"></div><div id="results" role="status">Cargando entradas…</div><div id="posts"></div>
+<a class="archive" href="https://telecentrodecartaojal.blogspot.com/" target="_blank" rel="noopener noreferrer">Visitar el antiguo blog del Telecentro ↗</a>
+</section>
+<section id="estanteria"><small>Capítulo II</small><h2>Lecturas del mes</h2>
+<div class="shelf"><div id="books"></div><article id="detail" aria-live="polite"></article></div></section>
+<section id="visita"><small>Capítulo III</small><h2>Ven a visitarnos</h2>
+<div class="info"><div><h3>Horario</h3><div id="times"></div><p>El horario puede variar en festivos.</p></div>
+<div><h3>Contacto</h3>Edificio de Usos Múltiples<br>Cartaojal, Antequera (Málaga)<p><a href="tel:+34952708364">952 70 83 64</a><br><a href="mailto:telecentrocartaojal@gmail.com">telecentrocartaojal@gmail.com</a></p><a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Edificio+de+Usos+Multiples+Cartaojal+Antequera">Ver en el mapa ↗</a></div>
+<div><h3>Préstamos</h3>Pregunta en el mostrador por el carné, el límite de ejemplares y las renovaciones. Cuida los libros y devuélvelos en la fecha acordada.<p><a target="_blank" rel="noopener noreferrer" href="https://www.juntadeandalucia.es/cultura/rbpa/abnetcl.cgi/">Catálogo de Andalucía ↗</a></p></div></div>
+</section></main>
+<footer><div class="wrap row">Biblioteca Municipal de Cartaojal · Ilustración creada con IA<button id="legal">Aviso legal y privacidad</button><a href="admin/" aria-label="Panel de administración" title="Administración"><svg width="17" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="8" width="13" height="10" rx="2"/><path d="M5 8V5a3.5 3.5 0 0 1 7 0v3.5"/></svg></a></div></footer>
+<dialog aria-labelledby="heading"><form method="dialog"><button aria-label="Cerrar">×</button></form><article></article></dialog>
+</body></html>

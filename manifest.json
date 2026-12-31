@@ -1,0 +1,17 @@
+{
+  "name": "Biblioteca Municipal de Cartaojal",
+  "short_name": "Cartaojal",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f6f1e7",
+  "background_color": "#f6f1e7",
+  "icons": [
+    {
+      "src": "assets/libro.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

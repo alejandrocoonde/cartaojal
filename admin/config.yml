@@ -1,0 +1,34 @@
+# Sustituye el bloque backend completo por el de DecapBridge Classic.
+backend:
+  name: git-gateway
+  branch: main
+  identity_url: https://pendiente.invalid/identity
+  gateway_url: https://pendiente.invalid/git
+
+locale: es
+media_folder: uploads
+public_folder: /uploads
+editor:
+  preview: false
+collections:
+  - name: blog
+    label: Biblioteca
+    files:
+      - name: noticias
+        label: Novedades
+        file: posts/index.json
+        format: json
+        fields:
+          - name: entradas
+            label: Entradas
+            label_singular: Entrada
+            widget: list
+            collapsed: true
+            summary: "{{fields.fecha}} · {{fields.titulo}}"
+            fields:
+              - {name: titulo, label: Título, widget: string}
+              - {name: fecha, label: Fecha, widget: datetime, date_format: DD/MM/YYYY, time_format: false, format: YYYY-MM-DD, picker_utc: true}
+              - {name: categoria, label: Categoría, widget: select, options: [Noticias, Talleres, Cuentacuentos, Actividades, Libros]}
+              - {name: texto, label: Texto, widget: text, hint: El primer párrafo será el resumen.}
+              - {name: foto, label: Foto, widget: image, required: false, choose_url: false, hint: Usa JPG o WebP con un nombre sencillo sin espacios.}
+              - {name: alt, label: Descripción de la foto, widget: string, required: false}
